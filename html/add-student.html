@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Add Student | SRMS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="dashboard-page">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRMS
+                <small>STUDENT RESULT MANAGEMENT SYSTEM</small></span></a>
+                <a class="back-link" href="admin.html">←Dashboard</a></header>
+    <main class="dashboard-wrap narrow-wrap">
+        <div class="page-heading">
+            <div>
+                <div class="eyebrow">ADMINISTRATION / STUDENT DATABASE</div>
+                <h1>Add student data</h1>
+                <p class="muted">Enter student profile and examination marks.</p>
+            </div>
+        </div>
+        <form id="addStudentForm" class="marksheet-card form-card">
+            <div class="form-section-title">Student information</div>
+            <div class="form-grid">
+                <div><label>Student full name</label><input id="name" required placeholder="Enter full name"></div>
+                <div><label>Roll number</label><input id="rollNo" required placeholder="e.g. 183"></div>
+                <div><label>Date of birth (DD-MM-YYYY)</label><input id="dob" required placeholder="15-08-2005"></div>
+                <div><label>Course</label><input id="course" required value="BCA"></div>
+                <div><label>Semester</label><input id="semester" required value="4"></div>
+                <div><label>Examination name</label><input id="exam" required value="Semester IV Examination"></div>
+            </div>
+            <div class="form-section-title spaced">Subject and marks</div>
+            <p class="muted small-muted">Enter one subject per row. You can add or remove rows.</p>
+            <div id="subjectRows"></div><button type="button" class="secondary-btn" id="addSubject">＋ Add
+                subject</button>
+            <div class="form-actions"><a class="cancel-link" href="admin.html">Cancel</a><button
+                    class="primary-btn compact-btn" type="submit">Save student record →</button></div>
+            <p id="saveMessage" class="form-message"></p>
+        </form>
+    </main>
+    <script src="../js/data.js"></script>
+    <script src="../js/add-student.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us | SRMS</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="login-page">
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRMS
+      <small>STUDENT RESULT MANAGEMENT SYSTEM</small></span></a>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    
+  </header>
+  <main class="content-page contact-layout">
+    <section class="content-hero">
+      <div class="eyebrow">GET IN TOUCH</div>
+      <h1>Contact <span>Us</span></h1>
+      <p>Have a question about the Student Result Management System? Send a message using the form.</p>
+
+      <div class="contact-details">
+        <div class="contact-detail">
+          <div class="info-icon">📍</div>
+          <div><b>Address</b><span>123, ABC College Road, Anand, Gujarat</span></div>
+        </div>
+        <div class="contact-detail">
+          <div class="info-icon">📞</div>
+          <div><b>Phone</b><a href="tel:+919876546738">+91 9876546738</a></div>
+        </div>
+        <div class="contact-detail">
+          <div class="info-icon">✉️</div>
+          <div><b>Email</b><a href="mailto:abccollege@gmail.com">abccollege@gmail.com</a></div>
+        </div>
+      </div>
+
+      <div class="social-links" aria-label="Social media links">
+        <a class="social-link" href="https://www.instagram.com/bca_apms?gwpx=cDVteTBncW4yOGJq" target="_blank" rel="noopener noreferrer">📷 Instagram</a>
+        <a class="social-link" href="https://www.facebook.com/share/1HHkzjaBCv/" target="_blank" rel="noopener noreferrer">📘 Facebook</a>
+        <a class="social-link" href="https://youtube.com/@pmpatelcollege1814?si=BZSM6bAksco2yAWv" target="_blank" rel="noopener noreferrer">▶ YouTube</a>
+      </div>
+    </section>
+    <section class="login-card contact-card">
+      <div class="eyebrow">SEND A MESSAGE</div>
+      <h2>Contact form</h2>
+      <form id="contactForm">
+        <label for="contactName">Your name</label><input id="contactName" name="name" required
+          placeholder="Enter your name">
+        <label for="contactEmail">Email address</label><input id="contactEmail" name="email" type="email" required
+          placeholder="Enter your email">
+        <label for="contactSubject">Subject</label><input id="contactSubject" name="subject" required
+          placeholder="Enter subject">
+        <label for="contactMessage">Message</label><textarea id="contactMessage" name="message" rows="5" required
+          placeholder="Write your message"></textarea>
+        <button class="primary-btn" type="submit">Submit message <span>→</span></button>
+        <p id="contactFeedback" class="form-message" role="status"></p>
+      </form>
+  
+    </section>
+  </main>
+  <footer class="footer"><span>© 2026 SRMS</span><span>SRMS College Portal</span></footer>
+  <script src="../js/contact.js"></script>
+</body>
+
+</html>

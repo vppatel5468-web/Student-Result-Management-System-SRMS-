@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Student Login | SRMS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="login-page">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRMS
+                <small>STUDENT RESULT MANAGEMENT SYSTEM</small></span></a>
+                <a class="back-link"
+            href="index.html">← Home</a></header>
+    <main class="single-login">
+        <section class="login-card">
+            <div class="card-icon">🎓</div>
+            <div class="eyebrow">STUDENT ACCESS</div>
+            <h2>Student Login</h2>
+            <p class="muted">Login using your roll number and date of birth.</p>
+            <form id="studentLoginForm"><label>Roll number</label><input id="studentRoll" required
+                    placeholder="Enter roll number"><label>Date of birth <span
+                        class="label-hint">(DD-MM-YYYY)</span></label><input id="studentDob" type="password" required
+                    placeholder="Enter date of birth"><button class="primary-btn">Login to student portal
+                    <span>→</span></button>
+                <p id="studentMessage" class="form-message"></p>
+            </form>
+            <div class="demo-hint"><b>Demo student login</b><br>Roll No: 18 &nbsp; DOB: 15-08-2005</div>
+        </section>
+    </main>
+    <script src="../js/data.js"></script>
+    <script src="../js/student-login.js"></script>
+</body>
+
+</html>

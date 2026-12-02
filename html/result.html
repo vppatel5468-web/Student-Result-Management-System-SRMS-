@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Student Result | SRMS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="dashboard-page">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRMS
+                <small>STUDENT RESULT MANAGEMENT SYSTEM</small></span></a>
+        <div class="header-actions"><span class="portal-status"><i></i> Student portal</span><button class="logout-btn"
+                id="studentLogout">Logout ↗</button></div>
+    </header>
+    <main class="dashboard-wrap">
+        <div class="page-heading">
+            <div>
+                <div class="eyebrow">STUDENT PORTAL / ACADEMIC RECORD</div>
+                <h1>Result Dashboard</h1>
+                <p class="muted">Welcome, <span id="welcomeName">Student</span>. Your academic overview is below.</p>
+            </div>
+            <div class="session-chip">COLLEGE <b>Shree P.M Patel</b></div>
+        </div>
+        <section class="student-banner">
+            <div class="avatar" id="studentInitial">S</div>
+            <div class="student-main">
+                <div class="eyebrow light">STUDENT PROFILE</div>
+                <h2 id="studentName">Student Name</h2>
+                <p id="studentCourse">Course / Semester</p>
+            </div>
+            <div class="student-meta"><span>ROLL NUMBER</span><strong id="studentRoll">—</strong></div>
+            <div class="student-meta"><span>EXAMINATION</span><strong id="examName">—</strong></div>
+        </section>
+        <section class="stats-grid">
+            <article class="stat-card"><span>Total marks</span><strong id="totalMarks">—</strong><small>Marks
+                    obtained</small></article>
+            <article class="stat-card"><span>Percentage</span><strong id="percentage">—</strong><small>Overall
+                    performance</small></article>
+            <article class="stat-card"><span>Result status</span><strong id="resultStatus"
+                    class="pass-text">—</strong><small>Final status</small></article>
+            <article class="stat-card"><span>Subjects</span><strong id="subjectCount">—</strong><small>Subjects
+                    evaluated</small></article>
+        </section>
+        <section class="marksheet-card">
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">PERFORMANCE REPORT</div>
+                    <h2>Subject-wise marksheet</h2>
+                </div><span class="verified">✓ DIGITAL RECORD</span>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Sr.</th>
+                            <th>Subject</th>
+                            <th>Subject code</th>
+                            <th>Max marks</th>
+                            <th>Obtained</th>
+                            <th>Grade</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="marksTable"></tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">TOTAL</td>
+                            <td id="maxTotal">—</td>
+                            <td id="obtainedTotal">—</td>
+                            <td colspan="2" id="finalGrade">—</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+            <div class="result-footnote">
+            <button class="print-btn" onclick="window.print()">Print marksheet ⤓</button>
+            </div>
+        </section>
+    </main>
+    <script src="../js/data.js"></script>
+    <script src="../js/result.js"></script>
+</body>
+
+</html>

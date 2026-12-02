@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin Dashboard | SRMS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="dashboard-page">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRMS
+                <small>STUDENT RESULT MANAGEMENT SYSTEM</small></span></a>
+                
+        <div class="header-actions"><span class="portal-status"><i></i> Admin portal</span><button class="logout-btn"
+                id="adminLogout">Logout ↗</button></div>
+    </header>
+    <main class="dashboard-wrap">
+        <div class="page-heading">
+            <div>
+                <div class="eyebrow">ADMINISTRATION / OVERVIEW</div>
+                <h1>Admin Dashboard</h1>
+                <p class="muted">Manage student profiles, examination details and marks.</p>
+            </div><a class="primary-link" href="add-student.html">＋ Add student data</a>
+        </div>
+        <section class="stats-grid">
+            <article class="stat-card"><span>Total students</span><strong id="studentCount">0</strong><small>Records in
+                    this demo</small></article>
+            <article class="stat-card"><span>Available actions</span><strong>03</strong><small>Add, edit and
+                    delete</small></article>
+            <article class="stat-card"><span>Portal</span><strong>ACTIVE</strong><small>Administrator view</small>
+            </article>
+            <article class="stat-card"><span>College</span><strong>SRMS</strong><small>Student records</small></article>
+        </section>
+        <section class="marksheet-card">
+            <div class="section-heading">
+                <div>
+                    <div class="eyebrow">STUDENT DATABASE</div>
+                    <h2>Student records</h2>
+                </div><a class="small-link" href="add-student.html">＋ Add new record</a>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Roll No.</th>
+                            <th>Student name</th>
+                            <th>Course</th>
+                            <th>Semester</th>
+                            <th>Subjects</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminStudentTable"></tbody>
+                </table>
+            </div>
+            <p class="security-note">This browser-only demo stores changes in localStorage. Do not use real or
+                confidential student information.</p>
+        </section>
+    </main>
+    <script src="../js/data.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Admin Login | SRMS</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="login-page">
+    <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRMS
+                <small>STUDENT RESULT MANAGEMENT SYSTEM</small></span></a>
+        <a class="back-link" href="index.html">← Home</a></header>
+    <main class="single-login">
+        <section class="login-card">
+            <div class="card-icon">▣</div>
+            <div class="eyebrow">AUTHORIZED ACCESS</div>
+            <h2>Admin Login</h2>
+            <p class="muted">Sign in to manage student information and results.</p>
+            <form id="adminLoginForm"><label>Admin username</label><input id="adminUser" required
+                    placeholder="Enter username"><label>Password</label><input id="adminPass" type="password" required
+                    placeholder="Enter password"><button class="primary-btn">Login as administrator
+                    <span>→</span></button>
+                <p id="adminMessage" class="form-message"></p>
+            </form>
+            <div class="demo-hint"><b>Demo admin login</b><br>Username: admin &nbsp; Password: admin123</div>
+                  
+        </section>
+    </main>
+    <script src="../js/admin-login.js"></script>
+</body>
+
+</html>
